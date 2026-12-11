@@ -1,8 +1,12 @@
-<h5 data-importer="text" align="left">Olá! Sou estudante de Engenharia de Software, apaixonado por construir pipelines de dados, sistemas backend e soluções escaláveis.
-<br>
-💻 Explorando Engenharia de Dados, Desenvolvimento Backend e Arquitetura de Software.
-
-🚀 Sempre aprendendo, desenvolvendo projetos e evoluindo.</h5>
+<h5 data-importer="text" align="left">Olá! Sou estudante de Engenharia de Software, com foco em Engenharia de Dados e paixão por transformar dados brutos em informações valiosas.
+<br><br>
+💻 Explorando a construção de pipelines de dados (ETL/ELT), processos de ingestão, transformação e armazenamento de dados.
+<br><br>
+⚙️ Estudando tecnologias e conceitos como Python, SQL, bancos de dados relacionais e não relacionais, Data Warehousing, Data Lakes, Big Data e processamento distribuído.
+<br><br>
+☁️ Aprimorando conhecimentos em Cloud Computing, orquestração de workflows, automação e infraestrutura de dados.
+<br><br>
+🚀 Sempre aprendendo, desenvolvendo projetos e buscando construir soluções de dados escaláveis, eficientes e confiáveis.</h5>
 
 ###
 
