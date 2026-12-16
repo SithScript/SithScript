@@ -1,47 +1,46 @@
-<h5 data-importer="text" align="left">Olá! Sou estudante de Engenharia de Software, com foco em Engenharia de Dados e paixão por transformar dados brutos em informações valiosas.
-<br><br>
-💻 Explorando a construção de pipelines de dados (ETL/ELT), processos de ingestão, transformação e armazenamento de dados.
-<br><br>
-⚙️ Estudando tecnologias e conceitos como Python, SQL, bancos de dados relacionais e não relacionais, Data Warehousing, Data Lakes, Big Data e processamento distribuído.
-<br><br>
-☁️ Aprimorando conhecimentos em Cloud Computing, orquestração de workflows, automação e infraestrutura de dados.
-<br><br>
-🚀 Sempre aprendendo, desenvolvendo projetos e buscando construir soluções de dados escaláveis, eficientes e confiáveis.</h5>
+<!-- ===== BANNER DE TOPO ===== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3a52,100:5a8a8a&height=180&section=header" width="100%"/>
 
-###
+<!-- ===== APRESENTAÇÃO ===== -->
+## 👋 Sobre mim
 
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
-</div>
+Estudante de **Engenharia de Software** construindo minha base em **Engenharia de Dados** do zero, sempre com projetos práticos sobre **problemas reais**, com dados públicos brasileiros e não datasets prontos de tutorial.
 
-###
+- 🔨 Hoje estou construindo pipelines em **arquitetura medalhão** (Bronze → Silver → Gold)
+- 📚 Documento cada etapa: o código, as decisões e o porquê de cada uma
+- 🎯 Meu objetivo é atuar como **Engenheiro de Dados Júnior**
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-</div>
+<!-- ===== STACK ===== -->
+## 🧰 Ferramentas que uso
 
-###
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,mysql,docker,git,github,vscode&theme=dark" />
+</p>
 
-<div data-importer="socials" align="left">
-  <a href="https://www.linkedin.com/in/leofredomrjunior/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+**Linguagens e dados:** Python · Pandas · SQL (MySQL)
+**Ambiente:** Git · GitHub · Docker · VS Code · Windows
+
+<!-- ===== ESTUDANDO ===== -->
+## 🎯 Foco de estudos
+
+- Python e SQL para manipulação de dados
+- Modelagem de bancos relacionais
+- Orquestração de pipelines (Airflow)
+- Data Warehouse e modelagem dimensional
+- Cloud (AWS / GCP)
+- Processamento distribuído (Spark)
+
+<!-- ===== CONTATO ===== -->
+## 📫 Contato
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/leofredomrjunior/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-</div>
+  <a href="mailto:leofredo.junior@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
-###
-
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
-</div>
-
-###
+<!-- ===== BANNER DE RODAPÉ ===== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3a52,100:5a8a8a&height=120&section=footer" width="100%"/>
