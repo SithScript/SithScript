@@ -4,7 +4,7 @@
 <!-- ===== APRESENTAÇÃO ===== -->
 ## 👋 Sobre mim
 
-Estudante de **Engenharia de Software** construindo minha base em **Engenharia de Dados** do zero, sempre com projetos práticos sobre **problemas reais**, com dados públicos brasileiros e não datasets prontos de tutorial.
+Estudante de **Engenharia de Software** com foco em **Engenharia de Dados**. Construo pipelines em Python e SQL sobre **problemas reais**, usando principalmente dados públicos brasileiros.
 
 - 🔨 Hoje estou construindo pipelines em **arquitetura medalhão** (Bronze → Silver → Gold)
 - 📚 Documento cada etapa: o código, as decisões e o porquê de cada uma
@@ -17,8 +17,8 @@ Estudante de **Engenharia de Software** construindo minha base em **Engenharia d
   <img src="https://skillicons.dev/icons?i=python,mysql,docker,git,github,vscode&theme=dark" />
 </p>
 
-**Linguagens e dados:** Python · Pandas · SQL (MySQL)
-**Ambiente:** Git · GitHub · Docker · VS Code · Windows
+- **Linguagens e dados:** Python · Pandas · SQL (MySQL, DuckDB) · Parquet
+- **Testes e ambiente:** pytest · Git · GitHub · VS Code
 
 <!-- ===== ESTUDANDO ===== -->
 ## 🎯 Foco de estudos
