@@ -1,5 +1,5 @@
 <!-- ===== BANNER DE TOPO ===== -->
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:141e30,50:243b55,100:6a3093&height=200&section=header&text=Data%20Engineering&fontSize=40&fontColor=A78BFA&fontAlign=70&fontAlignY=40&rotate=13&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C0017,100:800020&height=200&section=header&text=Data%20Engineering&fontSize=40&fontColor=FFF1F3&fontAlignY=38&animation=fadeIn" width="100%"/>
 
 <!-- ===== APRESENTAÇÃO ===== -->
 ## 👋 Sobre mim
@@ -44,5 +44,4 @@ Estudante de **Engenharia de Software** com foco em **Engenharia de Dados**. Con
 
 <!-- ===== BANNER DE RODAPÉ ===== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Engenharia+de+Dados;Pipelines+ETL+%2F+ELT;Bronze+%E2%86%92+Silver+%E2%86%92+Gold;Dados+brutos+%E2%86%92+informa%C3%A7%C3%A3o" />
-</p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=C94F68&center=true&vCenter=true&width=600&lines=Engenharia+de+Dados;Pipelines+ETL+%2F+ELT;Bronze+%E2%86%92+Silver+%E2%86%92+Gold;Dados+brutos+%E2%86%92+informa%C3%A7%C3%A3o" />
