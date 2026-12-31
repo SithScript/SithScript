@@ -8,7 +8,7 @@ Estudante de **Engenharia de Software** com foco em **Engenharia de Dados**. Con
 
 - 🔨 Hoje estou construindo pipelines em **arquitetura medalhão** (Bronze → Silver → Gold)
 - 📚 Documento cada etapa: o código, as decisões e o porquê de cada uma
-- 🎯 Meu objetivo é atuar como **Engenheiro de Dados Júnior**
+- 🎯 Tenho interesse em **engenharia de dados** aplicada a problemas reais
 
 <!-- ===== STACK ===== -->
 ## 🧰 Ferramentas que uso
